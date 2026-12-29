@@ -120,9 +120,12 @@ endmodule
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-hikmethan-kolays-projects.vercel.app/api?username=hikmethankolay&show_icons=true&hide_border=true&count_private=true&hide_rank=true&exclude_repo=github-readme-stats&theme=github_dark" />
     <img height="170" src="https://github-readme-stats-hikmethan-kolays-projects.vercel.app/api?username=hikmethankolay&show_icons=true&hide_border=true&count_private=true&hide_rank=true&exclude_repo=github-readme-stats" alt="GitHub stats" />
   </picture>
+</p>
+
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-hikmethan-kolays-projects.vercel.app/api/top-langs/?username=hikmethankolay&layout=compact&hide_border=true&hide=tex&exclude_repo=github-readme-stats,BillionMail,twinejs&theme=github_dark" />
-    <img height="170" src="https://github-readme-stats-hikmethan-kolays-projects.vercel.app/api/top-langs/?username=hikmethankolay&layout=compact&hide_border=true&hide=tex&exclude_repo=github-readme-stats,BillionMail,twinejs" alt="Most used languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hikmethankolay&theme=github_dark" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hikmethankolay&theme=github" width="100%" alt="Profile summary with a graph of my GitHub contributions over the last year" />
   </picture>
 </p>
 
