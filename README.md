@@ -22,41 +22,30 @@ endmodule
 
 ## 🚀 Featured projects
 
+**[Timur-RV32IMC](https://github.com/hikmethankolay/Timur-RV32IMC)**: a complete RISC-V microcontroller written from scratch in Verilog
+
 <p align="center">
-  <a href="https://github.com/hikmethankolay/Timur-RV32IMC">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-hikmethan-kolays-projects.vercel.app/api/pin/?username=hikmethankolay&repo=Timur-RV32IMC&theme=github_dark&hide_border=true" />
-      <img src="https://github-readme-stats-hikmethan-kolays-projects.vercel.app/api/pin/?username=hikmethankolay&repo=Timur-RV32IMC&hide_border=true" alt="Timur-RV32IMC repository card" />
-    </picture>
-  </a>
-  <a href="https://github.com/hikmethankolay/spring-boot-backend-template">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-hikmethan-kolays-projects.vercel.app/api/pin/?username=hikmethankolay&repo=spring-boot-backend-template&theme=github_dark&hide_border=true" />
-      <img src="https://github-readme-stats-hikmethan-kolays-projects.vercel.app/api/pin/?username=hikmethankolay&repo=spring-boot-backend-template&hide_border=true" alt="spring-boot-backend-template repository card" />
-    </picture>
-  </a>
-  <a href="https://github.com/hikmethankolay/kagan-os">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-hikmethan-kolays-projects.vercel.app/api/pin/?username=hikmethankolay&repo=kagan-os&theme=github_dark&hide_border=true" />
-      <img src="https://github-readme-stats-hikmethan-kolays-projects.vercel.app/api/pin/?username=hikmethankolay&repo=kagan-os&hide_border=true" alt="kagan-os repository card" />
-    </picture>
-  </a>
+  <a href="https://github.com/hikmethankolay/Timur-RV32IMC"><img src="https://raw.githubusercontent.com/hikmethankolay/Timur-RV32IMC/main/docs/diagrams/soc.svg" width="560" alt="Block diagram of the Timur SoC: CPU core, AHB-Lite bus with two masters, ROM, RAM, VGA, and an APB bridge to the peripherals" /></a>
 </p>
 
-**[Timur-RV32IMC](https://github.com/hikmethankolay/Timur-RV32IMC)**: a complete RISC-V microcontroller written from scratch in Verilog
 - Five-stage pipelined RV32IMC CPU at **50 MHz** on a Terasic DE10-Lite (Intel MAX 10)
 - Runs real C (GCC + newlib-nano): `printf`, `malloc`, interrupts and traps
 - AHB-Lite bus with CPU and DMA masters, APB peripherals for UART, GPIO and **640×480 VGA**
 - **41 testbenches** checked against a Python reference model, run in CI on every push
 
 **[spring-boot-backend-template](https://github.com/hikmethankolay/spring-boot-backend-template)**: a secure, tested starting point for Spring Boot REST backends
-- Auth already done: JWTs with rotating refresh tokens and reuse detection, **two-factor authentication**, GitHub and Google login, device sessions, lockout and rate limiting
-- Production defaults: Redis caching, an email outbox with retries, metrics, alerts, a Grafana dashboard and tracing
-- **210+ tests** against real PostgreSQL and Redis containers, plus architecture rules, mutation testing, a k6 load test and an image vulnerability scan in CI
-- Signed multi-arch Docker images with an SBOM; Kubernetes manifests pass the `restricted` Pod Security Standard
-- Built with Spring Boot 4.1, Java 25, PostgreSQL 18 and Redis 8
 
-**[Kagan](https://github.com/hikmethankolay/kagan-os)**: a small UNIX-like OS in C and NASM for 32-bit x86, with planned RISC-V and ARM ports *(just started)*
+<p align="center">
+  <a href="https://github.com/hikmethankolay/spring-boot-backend-template"><img src="https://raw.githubusercontent.com/hikmethankolay/spring-boot-backend-template/main/docs/public/demo.svg" width="560" alt="Terminal demo: setup, dev and smoke-test scripts start the backend and exercise sign-up, login, notes and account deletion" /></a>
+</p>
+
+- Auth already done: JWTs with rotating refresh tokens and reuse detection, **passkeys**, **two-factor authentication**, GitHub and Google login, device sessions, lockout and rate limiting
+- Production defaults: Redis caching, an email outbox with retries, metrics, alerts, a Grafana dashboard and tracing
+- **600+ tests**, 280 of them against real PostgreSQL, Redis and S3-compatible containers, plus architecture rules, mutation testing, a k6 load test and an image vulnerability scan in CI
+- Signed multi-arch Docker images with an SBOM; Kubernetes manifests pass the `restricted` Pod Security Standard
+- Built with Spring Boot 4.2, Java 25, PostgreSQL 19 and Redis 8
+
+**[Kagan](https://github.com/hikmethankolay/kagan-os)**: a small UNIX-like OS in C and NASM for 32-bit x86, with planned RISC-V and ARM ports *(pre-alpha: designed and planned, does not boot yet)*
 
 <details>
 <summary><b>More projects</b></summary>
@@ -80,7 +69,7 @@ endmodule
 **Software**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,py,spring,nodejs,express,react,mysql,postgres&perline=11" alt="C, C++, Java, JavaScript, Spring Boot, Node.js, Express, React, MySQL, PostgreSQL" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,py,spring,nodejs,express,react,mysql,postgres&perline=11" alt="C, C++, Java, JavaScript, Python, Spring Boot, Node.js, Express, React, MySQL, PostgreSQL" />
 </p>
 
 **Hardware**
@@ -123,18 +112,12 @@ endmodule
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-hikmethan-kolays-projects.vercel.app/api?username=hikmethankolay&show_icons=true&hide_border=true&count_private=true&exclude_repo=github-readme-stats&theme=github_dark" />
-    <img height="170" src="https://github-readme-stats-hikmethan-kolays-projects.vercel.app/api?username=hikmethankolay&show_icons=true&hide_border=true&count_private=true&exclude_repo=github-readme-stats" alt="GitHub stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-hikmethan-kolays-projects.vercel.app/api?username=hikmethankolay&show_icons=true&hide_border=true&count_private=true&hide_rank=true&exclude_repo=github-readme-stats&theme=github_dark" />
+    <img height="170" src="https://github-readme-stats-hikmethan-kolays-projects.vercel.app/api?username=hikmethankolay&show_icons=true&hide_border=true&count_private=true&hide_rank=true&exclude_repo=github-readme-stats" alt="GitHub stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-hikmethan-kolays-projects.vercel.app/api/top-langs/?username=hikmethankolay&layout=compact&hide_border=true&exclude_repo=github-readme-stats&theme=github_dark" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=hikmethankolay&theme=github-dark-blue&hide_border=true" />
-    <img src="https://streak-stats.demolab.com?user=hikmethankolay&hide_border=true" alt="GitHub contribution streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-hikmethan-kolays-projects.vercel.app/api/top-langs/?username=hikmethankolay&layout=compact&hide_border=true&hide=tex&exclude_repo=github-readme-stats,BillionMail,twinejs&theme=github_dark" />
+    <img height="170" src="https://github-readme-stats-hikmethan-kolays-projects.vercel.app/api/top-langs/?username=hikmethankolay&layout=compact&hide_border=true&hide=tex&exclude_repo=github-readme-stats,BillionMail,twinejs" alt="Most used languages" />
   </picture>
 </p>
 
