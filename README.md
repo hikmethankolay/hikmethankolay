@@ -25,7 +25,12 @@ endmodule
 **[Timur-RV32IMC](https://github.com/hikmethankolay/Timur-RV32IMC)**: a complete RISC-V microcontroller written from scratch in Verilog
 
 <p align="center">
-  <a href="https://github.com/hikmethankolay/Timur-RV32IMC"><img src="https://raw.githubusercontent.com/hikmethankolay/Timur-RV32IMC/main/docs/diagrams/soc.svg" width="560" alt="Block diagram of the Timur SoC: CPU core, AHB-Lite bus with two masters, ROM, RAM, VGA, and an APB bridge to the peripherals" /></a>
+  <a href="https://github.com/hikmethankolay/Timur-RV32IMC">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hikmethankolay/hikmethankolay/main/assets/timur-soc-dark.svg" />
+      <img src="https://raw.githubusercontent.com/hikmethankolay/Timur-RV32IMC/main/docs/diagrams/soc.svg" width="560" alt="Block diagram of the Timur SoC: CPU core, AHB-Lite bus with two masters, ROM, RAM, VGA, and an APB bridge to the peripherals" />
+    </picture>
+  </a>
 </p>
 
 - Five-stage pipelined RV32IMC CPU at **50 MHz** on a Terasic DE10-Lite (Intel MAX 10)
