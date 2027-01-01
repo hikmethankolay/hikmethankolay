@@ -50,7 +50,7 @@ endmodule
 - Signed multi-arch Docker images with an SBOM; Kubernetes manifests pass the `restricted` Pod Security Standard
 - Built with Spring Boot 4.2, Java 25, PostgreSQL 19 and Redis 8
 
-**[Kagan](https://github.com/hikmethankolay/kagan-os)**: a small UNIX-like OS in C and NASM for 32-bit x86, with planned RISC-V and ARM ports *(pre-alpha: designed and planned, does not boot yet)*
+**[Kagan](https://github.com/hikmethankolay/kagan-os)**: a small UNIX-like OS in C and assembly for 64-bit x86 (UEFI, multicore, NVMe), with planned RV64 and AArch64 ports *(pre-alpha: designed and planned, does not boot yet)*
 
 <details>
 <summary><b>More projects</b></summary>
