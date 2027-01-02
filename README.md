@@ -38,7 +38,6 @@ endmodule
 - 16 KB instruction and data caches in front of 64 MB SDRAM, a two-channel DMA engine, and **720p VGA** in 256 colours
 - Runs real C (GCC + newlib-nano), loaded by its own boot loader over UART, SPI flash or SD card, and debugged with GDB over JTAG
 - **76 testbenches** checked against a Python reference model, plus all 361 official RISC-V certification tests and 146 riscv-formal checks
-- An earlier version (RV32IMC, 50 MHz) ran on the real board; the new one is verified in simulation so far
 
 **[spring-boot-backend-template](https://github.com/hikmethankolay/spring-boot-backend-template)**: a secure, tested starting point for Spring Boot REST backends
 
